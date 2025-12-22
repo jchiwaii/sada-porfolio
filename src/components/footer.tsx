@@ -37,7 +37,7 @@ export function Footer() {
 
                     {/* Signature */}
                     <div className="mb-6 text-lg font-display italic text-muted-foreground">
-                        <span>Regards </span>
+                        <span>Crafted with regards </span>
                         <a
                             href="https://www.linkedin.com/in/john-chiwai/"
                             target="_blank"

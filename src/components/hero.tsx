@@ -60,8 +60,8 @@ export function Hero() {
                     transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
                     className="flex flex-col sm:flex-row gap-4 mb-12 w-full"
                 >
-                    <a href="#contact" className="group flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-foreground text-background font-medium text-base tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300 shadow-lg shadow-white/5">
-                        Contact Me
+                    <a href="https://drive.google.com/file/d/1NOFCFHdiENhe_XkXEBS0O1YR9_LhGYRY/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" className="group flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-foreground text-background font-medium text-base tracking-wide hover:bg-primary hover:text-primary-foreground transition-all duration-300 shadow-lg shadow-white/5">
+                        View CV
                         <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </a>
                     <a href="#experience" className="px-8 py-4 rounded-full border border-white/10 text-foreground font-medium text-base tracking-wide bg-white/5 hover:bg-white/10 transition-colors flex items-center justify-center backdrop-blur-sm">
